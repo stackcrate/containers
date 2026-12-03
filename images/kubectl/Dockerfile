@@ -5,9 +5,9 @@ FROM curlimages/curl:8.18.0 AS fetcher
 ARG KUBECTL_VERSION=v1.37.3
 ARG TARGETARCH
 ARG IMAGE_DESCRIPTION="Kubernetes command-line tool (kubectl)"
-ARG IMAGE_AUTHORS="KlickTipp"
-ARG IMAGE_VENDOR="KlickTipp"
-ARG IMAGE_SOURCE="https://github.com/klicktipp/containers"
+ARG IMAGE_AUTHORS="stackcrate"
+ARG IMAGE_VENDOR="stackcrate"
+ARG IMAGE_SOURCE="https://github.com/stackcrate/containers"
 
 RUN curl --fail --silent --show-error --location --output /tmp/kubectl "https://dl.k8s.io/release/${KUBECTL_VERSION}/bin/linux/${TARGETARCH}/kubectl" \
     && chmod 0755 /tmp/kubectl

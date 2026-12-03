@@ -1,9 +1,9 @@
 # image-version: SNDS_EXPORTER_VERSION
 ARG SNDS_EXPORTER_VERSION=0.2.4
 ARG IMAGE_DESCRIPTION="Microsoft SNDS Prometheus exporter"
-ARG IMAGE_AUTHORS="KlickTipp"
-ARG IMAGE_VENDOR="KlickTipp"
-ARG IMAGE_SOURCE="https://github.com/klicktipp/containers"
+ARG IMAGE_AUTHORS="stackcrate"
+ARG IMAGE_VENDOR="stackcrate"
+ARG IMAGE_SOURCE="https://github.com/stackcrate/containers"
 
 FROM python:3.14-slim
 

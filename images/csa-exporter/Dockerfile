@@ -1,9 +1,9 @@
 # image-version: CSA_EXPORTER_VERSION
 ARG CSA_EXPORTER_VERSION=0.3.1
 ARG IMAGE_DESCRIPTION="Certified Senders Alliance Prometheus exporter"
-ARG IMAGE_AUTHORS="KlickTipp"
-ARG IMAGE_VENDOR="KlickTipp"
-ARG IMAGE_SOURCE="https://github.com/klicktipp/containers"
+ARG IMAGE_AUTHORS="stackcrate"
+ARG IMAGE_VENDOR="stackcrate"
+ARG IMAGE_SOURCE="https://github.com/stackcrate/containers"
 
 FROM python:3.14-slim
 
