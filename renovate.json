@@ -6,6 +6,15 @@
   ],
   "addLabels": ["{{updateType}}"],
   "semanticCommits": "enabled",
+  "separateMajorMinor": true,
+  "separateMinorPatch": true,
+  "vulnerabilityAlerts": {
+    "addLabels": ["security"]
+  },
+  "osvVulnerabilityAlerts": true,
+  "dependencyDashboard": {
+    "osvVulnerabilitySummary": "all"
+  },
   "packageRules": [
     {
       "matchPackageNames": ["kubernetes/kubernetes"],
