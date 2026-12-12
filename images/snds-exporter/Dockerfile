@@ -5,7 +5,7 @@ ARG IMAGE_AUTHORS="stackcrate"
 ARG IMAGE_VENDOR="stackcrate"
 ARG IMAGE_SOURCE="https://github.com/stackcrate/containers"
 
-FROM python:3.14-slim
+FROM python:3.14-slim@sha256:03d49e06b761277805c529646a538515c22d7b1e2240fc62b704b0e027a2ae2e
 
 ARG SNDS_EXPORTER_VERSION
 ARG IMAGE_DESCRIPTION
